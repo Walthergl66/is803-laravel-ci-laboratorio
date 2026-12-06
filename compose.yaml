@@ -1,0 +1,13 @@
+name: grupo02-reservas
+services:
+  api:
+    build: .
+    container_name: grupo02-reservas-lab
+    ports:
+      - "127.0.0.1:9800:9700"
+    volumes:
+      - .:/app
+      - grupo02_reservas_vendor:/app/vendor
+    env_file: .env
+volumes:
+  grupo02_reservas_vendor:

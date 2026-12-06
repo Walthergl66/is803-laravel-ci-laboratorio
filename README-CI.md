@@ -1,0 +1,1 @@
+Laboratorio independiente Laravel para IS803 Grupo 04. PHP 8.4 es necesario por las versiones fijadas en composer.lock. El flujo .github/workflows/ci.yml instala Composer, configura .env, valida sintaxis y ejecuta pruebas ante push o pull_request. Prueba: tests/Feature/HealthTest.php comprueba GET /api/health. Nunca subir .env ni secretos.
