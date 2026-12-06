@@ -10,6 +10,6 @@ class HealthTest extends TestCase
     {
         $this->getJson('/api/health')
             ->assertOk()
-            ->assertExactJson(['status' => 'fallo_controlado']);
+            ->assertExactJson(['status' => 'ok']);
     }
 }
